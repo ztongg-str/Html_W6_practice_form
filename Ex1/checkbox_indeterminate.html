@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            padding: 20px;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        input[type= checkbox]{
+            cursor: pointer;
+            width: 18px;
+            height: 18px;
+            accent-color: #333; /*this will change the inner color of the checkbox*/
+        }
+
+        input[type=checkbox]:checked{
+            outline: 3px solid green;
+            accent-color: green;
+        }
+
+        input[type= checkbox]:indeterminate{
+            outline: 3px solid orange;
+            accent-color: orange;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Display a different style when the checkbox is checked</h1>
+    <label for="label">What do you have?</label><br>
+    <form class="form">
+        <div>
+            <input type="checkbox" id="vehicle1" name="vehicle1">
+            <label for="vehicle1">I have toyota</label>
+        </div>
+        <div>
+            <input type="checkbox" id="vehicle2" name="vehicle2">
+            <label for="vehicle2">I have lexus</label>
+        </div>
+        <div>
+            <input type="checkbox" id="vehicle3" name="vehicle3">
+            <label for="vehicle3">I have mazda</label>
+        </div>
+        <div>
+            <input type="checkbox" id="vehicle4" name="vehicle4">
+            <label for="vehicle4">I have other vehicles (indeterminate)</label>
+        </div>
+    </form>
+
+    
+</body>
+
+</html>
+
+<!-- <script>
+        // Set the indeterminate state on page load
+        const indeterminateCheckbox = document.getElementById('vehicle4');
+        indeterminateCheckbox.indeterminate = true;
+
+        // When user clicks the indeterminate checkbox, toggle between states
+        indeterminateCheckbox.addEventListener('change', function() {
+            if (this.checked) {
+                this.indeterminate = false;
+            }
+        });
+    </script> -->

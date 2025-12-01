@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* Highlight focused form controls */
+        input:focus,
+        select:focus {
+            outline: none;
+            border-color: #6366f1;
+            box-shadow: 0 0 0 3px rgba(99,102,241,0.18);
+            transition: box-shadow 0.3s ease, 
+            border-color 0.3 ease;
+        }
+
+    </style>
+</head>
+<body>
+
+    <h2>My Type of Element (using Select)</h2>
+    <input type="text" placeholder="Enter your name:"> <br><br>
+    <label for="magic">Choose your elements:</label>
+    <select name="magic" id="magic">
+        <option value="fire">Fire</option>
+        <option value="water">Water</option>
+        <option value="earth">Earth</option>
+        <option value="wind">Wind</option>
+    </select><br><br>
+
+    <input type="submit" value="Submittt">
+</body>
+</html>
